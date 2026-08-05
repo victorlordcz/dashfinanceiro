@@ -1,0 +1,6 @@
+{
+  "yield_minimo_padrao": 15.0,
+  "fator_teto": 0.5,
+  "crescimento_max_projetado": 20.0,
+  "cache_ttl_horas": 12
+}

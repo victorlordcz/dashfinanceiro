@@ -1,0 +1,19 @@
+# Ambiente virtual
+.venv/
+__pycache__/
+*.pyc
+
+# Dados pessoais do usuário (posição real, carteira configurada) — nunca versionar
+minha_posicao.json
+minha_carteira.json
+carteira_alvo.json
+
+# Cache de dados de mercado (regenerado automaticamente pelo app)
+cache/
+cache_backtest/
+
+# Editor / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
