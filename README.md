@@ -58,7 +58,11 @@ verificável e o que é hipótese.
 
 ## 🖼️ Screenshots
 
-_(adicione aqui algumas capturas de tela do app rodando)_
+<img width="1914" height="951" alt="image" src="https://github.com/user-attachments/assets/b29adf23-4f8c-429a-ba63-e0e0de09ed42" />
+
+<img width="1674" height="949" alt="image" src="https://github.com/user-attachments/assets/eb25163c-5043-46dc-bf66-99d7cdc3d5c3" />
+
+
 
 ## 🛠️ Stack
 
